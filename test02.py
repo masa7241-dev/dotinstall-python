@@ -1,3 +1,11 @@
+# bd="2012-11-27"
+# print(bd.split("-"))
+# bd=["2012", "11", "25"]
+# print("-".join(bd))
+
+bd = [2026, 1, 24]
+print("-".join([str(n) for n in bd]))
+
 # num = input("Enter a number: ")
 # num = input("Enter a number: ")
 
